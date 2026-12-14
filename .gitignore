@@ -2,3 +2,6 @@
 .git/
 __pycache__/
 *.pyc
+
+# Отчёты этапов, не добавлять в Git
+STAGE*.md
